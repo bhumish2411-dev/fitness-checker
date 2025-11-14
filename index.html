@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fitness Checker</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- jsPDF CDN -->
+   <link rel="manifest" href="manifest.json">
+
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+
+
+
+</head>
+<body>
+  <div class="container" id="quiz-page">
+    <h1>🏋️‍♀️ Fitness Checker</h1>
+    <p>Answer a few quick questions to check your fitness level!</p>
+
+    <form id="fitness-form">
+      <div class="question">
+        <label>1️⃣ How often do you exercise per week?</label>
+        <select name="exercise">
+          <option value="1">Rarely</option>
+          <option value="2">1–2 days</option>
+          <option value="3">3–4 days</option>
+          <option value="4">5+ days</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label>2️⃣ How is your daily water intake?</label>
+        <select name="water">
+          <option value="1">Less than 1L</option>
+          <option value="2">1–2L</option>
+          <option value="3">2–3L</option>
+          <option value="4">More than 3L</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label>3️⃣ How balanced is your diet?</label>
+        <select name="diet">
+          <option value="1">Poor</option>
+          <option value="2">Average</option>
+          <option value="3">Good</option>
+          <option value="4">Excellent</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label>4️⃣ How many hours do you sleep per night?</label>
+        <select name="sleep">
+          <option value="1">Less than 5 hours</option>
+          <option value="2">5–6 hours</option>
+          <option value="3">7–8 hours</option>
+          <option value="4">8+ hours</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Check Fitness</button>
+    </form>
+  </div>
+
+  <div class="container hidden" id="report-page">
+    <h1>Your Fitness Report 💪</h1>
+    <div class="meter">
+      <div class="needle" id="needle"></div>
+      <div class="meter-text" id="fitness-score">0%</div>
+    </div>
+
+    <div id="advice"></div>
+
+    <div class="btn-group">
+      <button class="btn" id="save-report">Save Report</button>
+      <button class="btn" id="download-pdf">Download PDF</button>
+      <button class="btn" id="back-btn">Back</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

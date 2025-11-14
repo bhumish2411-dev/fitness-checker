@@ -1,0 +1,21 @@
+{
+  "name": "Fitness Checker",
+  "short_name": "FitnessApp",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#00695c",
+  "theme_color": "#00bfa5",
+  "description": "Check your fitness score, get diet and exercise plans instantly!",
+  "icons": [
+    {
+      "src": "icon192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
